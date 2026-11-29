@@ -99,11 +99,10 @@
       enable = true;
       defaultApplication.enable = true;
     };
-    # Temporarily disabled due to https://github.com/yshui/picom/issues/1511
-    # picom = {
-    #   enable = true;
-    #   systemd.target = "bspwm-session.target";
-    # };
+    picom = {
+      enable = true;
+      systemd.target = "bspwm-session.target";
+    };
     pointer-cursor.enable = true;
     polkit-agent.enable = true;
     polybar = {
