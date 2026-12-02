@@ -147,6 +147,7 @@
       enable = true;
       systemd.target = "bspwm-session.target";
     };
+    yazi.enable = true;
     yuzu.enable = false; # FIXME: Wait for the dust to settle.
     zellij.enable = true;
     zoxide.enable = true;
@@ -179,7 +180,6 @@
     ripgrep
     bottom
     ouch
-    yazi
     devenv
 
     # Media
