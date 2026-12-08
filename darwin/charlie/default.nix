@@ -52,6 +52,10 @@
       "yubico-authenticator"
       "keepassxc"
       "discord"
+      "claude-code"
+      "claude"
+      "codex"
+      "rustdesk"
     ];
   };
 }
