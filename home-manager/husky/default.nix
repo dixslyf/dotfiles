@@ -145,6 +145,7 @@
       enable = true;
       systemd.target = "bspwm-session.target";
     };
+    yazi.enable = true;
     yubikey.enable = true;
     zellij.enable = true;
     zoxide.enable = true;
@@ -177,7 +178,6 @@
     ripgrep
     bottom
     ouch
-    yazi
     devenv
 
     # Media

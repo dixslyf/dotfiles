@@ -54,6 +54,7 @@
       };
     };
     tealdeer.enable = true;
+    yazi.enable = true;
     zellij.enable = true;
     zoxide.enable = true;
   };
@@ -90,7 +91,6 @@
     ripgrep
     bottom
     ouch
-    yazi
     docker-client
     colima
     docker-credential-helpers

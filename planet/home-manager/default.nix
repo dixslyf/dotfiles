@@ -69,6 +69,7 @@ _: {
     ./wlsunset
     ./xdg-terminal-exec
     ./yubikey
+    ./yazi
     ./yuzu
     ./zathura
     ./zellij
