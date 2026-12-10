@@ -55,6 +55,7 @@ _: {
     ./qt
     ./qutebrowser
     ./redshift
+    (importModule ./rex { })
     ./rofi
     ./sioyek
     ./ssh

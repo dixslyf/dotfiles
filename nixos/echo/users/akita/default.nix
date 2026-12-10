@@ -20,6 +20,8 @@
           "uinput"
         ];
         hashedPasswordFile = config.sops.secrets."user-passwords/akita".path;
+        # Keep the Rex server and its sessions running while logged out.
+        linger = true;
       };
     };
   };

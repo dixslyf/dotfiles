@@ -18,6 +18,7 @@ _: {
     ./secure-boot
     ./sddm
     ./steam
+    ./tailscale
     ./tlp
     ./udisks2
     ./upower
