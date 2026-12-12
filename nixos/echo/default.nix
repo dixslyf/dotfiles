@@ -9,6 +9,7 @@
     ./sops
     ./disks.nix
     ./hardware.nix
+    ./fans.nix
   ];
 
   boot = {
