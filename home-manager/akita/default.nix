@@ -119,6 +119,13 @@
       enable = true;
       systemd.target = "bspwm-session.target";
     };
+    rex = {
+      enable = true;
+      server = {
+        enable = true;
+        tailscale.enable = true;
+      };
+    };
     rofi.enable = true;
     sioyek = {
       enable = true;
