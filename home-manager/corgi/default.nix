@@ -46,6 +46,7 @@
       enable = true;
       defaultApplication.enable = true;
     };
+    rex.enable = true;
     syncthing = {
       enable = true;
       sync = {
