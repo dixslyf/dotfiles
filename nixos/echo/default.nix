@@ -109,6 +109,7 @@
     qmk.enable = true;
     secure-boot.enable = true;
     sddm.enable = true;
+    tailscale.enable = true;
     udisks2.enable = true;
     xdg.enable = true;
     yubikey.enable = true;
